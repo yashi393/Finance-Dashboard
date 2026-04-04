@@ -1,16 +1,110 @@
-# React + Vite
+💸 Finance Analytics Dashboard
+A modern, interactive Personal Finance Dashboard built using React, designed to help users track income, expenses, and financial trends through intuitive data visualization.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Overview
+The Finance Analytics Dashboard is a frontend-based application that simulates a real-world fintech dashboard. It allows users to monitor financial activity, analyze spending patterns, and gain meaningful insights using dynamic charts and a clean UI.
 
-Currently, two official plugins are available:
+This project focuses on UI/UX design, state management, and data visualization, making it ideal for demonstrating frontend development skills.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ Features
+📊 Dashboard Overview
+Summary cards for:
+Total Balance
+Total Income
+Total Expenses
+Dynamic calculations based on transaction data
+💳 Transactions Management
+View all transactions with:
+Date
+Category
+Type (Income/Expense)
+Amount
+Search functionality for filtering transactions
+Admin-only actions:
+Add new transactions
+Delete transactions
+📈 Data Visualization
+Pie Chart – Category-wise expense breakdown
+Line Chart – Financial trend over time
+Bar Chart – Category expense comparison
+Fully dynamic and updates in real-time
+🔐 Role-Based UI (Simulated)
+User
+Can view data only
+Admin
+Can add and delete transactions
+💡 Insights Section
+Highlights key financial metrics:
+Highest spending category
+Total expenses
+Net balance
+🎨 UI/UX Highlights
+Modern dark theme design
+Gradient-based summary cards
+Clean and structured layout
+Responsive across devices
+Smooth hover and interaction effects
+🛠️ Tech Stack
+Frontend: React.js
+Styling: Tailwind CSS
+Charts: Recharts
+Build Tool: Vite
+Language: JavaScript (ES6)
+📂 Project Structure
+finance-dashboard/ │ ├── src/ │ ├── App.jsx │ ├── index.css │ └── main.jsx │ ├── public/ ├── package.json └── README.md
 
-## React Compiler
+⚙️ Installation & Setup
+Follow these steps to run the project locally:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Clone the repository
+git clone <your-repo-link>
 
-## Expanding the ESLint configuration
+# Navigate to project folder
+cd finance-dashboard
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+📌 Usage
+- Switch between User/Admin role using the dropdown
+- Admin can:
+   - Add new transactions
+   - Delete transactions
+- Use search bar to filter transactions by category
+- View charts and insights for financial analysis
+
+📊 Data Handling
+- Transactions are stored in component state
+- Real-time calculations for:
+   - Income
+   - Expenses
+   - Balance
+- Data is dynamically passed into charts
+
+🚧 Challenges Faced
+- Tailwind CSS and PostCSS configuration issues
+- Managing dynamic chart updates
+- Debugging runtime errors (white screen issues)
+- Designing a clean and responsive UI
+
+🔮 Future Enhancements
+- Backend integration (Node.js / Firebase)
+- Authentication system
+- Export reports (CSV/PDF)
+- Advanced filtering (date range, category)
+- Persistent storage (localStorage / database)
+
+
+👩‍💻 Author
+
+Yashi Depani
+Frontend Developer | Aspiring Data Analyst
+
+
+
+📄 License
+
+This project is for educational and evaluation purposes.
